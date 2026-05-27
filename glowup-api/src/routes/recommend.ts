@@ -1,7 +1,7 @@
 import { Router, type Request, type Response } from "express";
 import { z } from "zod";
-import { getRecommendation } from "../services/openai.js";
-import type { ApiError } from "../types.js";
+import { getRecommendation } from "../services/openai";
+import type { ApiError } from "../types";
 
 export const recommendRouter = Router();
 

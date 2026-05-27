@@ -1,7 +1,7 @@
 import { Router, type Request, type Response } from "express";
 import { z } from "zod";
-import { getFeedback } from "../services/openai.js";
-import type { ApiError } from "../types.js";
+import { getFeedback } from "../services/openai";
+import type { ApiError } from "../types";
 
 export const feedbackRouter = Router();
 
@@ -11,23 +11,34 @@ const FoundationSchema = z.object({
   shade: z.string(),
   coverage: z.string(),
   finish: z.string(),
+  application: z.string().optional().default(''),
 });
 
 const EyesSchema = z.object({
-  eyeshadow: z.array(z.string()),
-  liner: z.string(),
-  mascara: z.string(),
+  shape: z.string().optional().default(''),
+  colors: z.array(z.string()).optional().default([]),
+  technique: z.array(z.string()).optional().default([]),
+  eyeshadow: z.array(z.string()).optional().default([]),
+  liner: z.string().optional().default(''),
+  mascara: z.string().optional().default(''),
 });
 
 const LipsSchema = z.object({
   color: z.string(),
   finish: z.string(),
-  technique: z.string(),
+  technique: z.union([z.string(), z.array(z.string())]).transform((v) =>
+    Array.isArray(v) ? v : [v],
+  ),
 });
 
 const BlushSchema = z.object({
   color: z.string(),
   placement: z.string(),
+});
+
+const ContourSchema = z.object({
+  technique: z.string().optional().default(''),
+  placement: z.string().optional().default(''),
 });
 
 const HighlighterSchema = z.object({
@@ -37,10 +48,12 @@ const HighlighterSchema = z.object({
 const RecommendationSchema = z.object({
   skinTone: z.string(),
   faceShape: z.string(),
+  overallVibe: z.string().optional().default(''),
   foundation: FoundationSchema,
   eyes: EyesSchema,
   lips: LipsSchema,
   blush: BlushSchema,
+  contour: ContourSchema.optional().default({ technique: '', placement: '' }),
   highlighter: HighlighterSchema,
   tips: z.array(z.string()),
 });

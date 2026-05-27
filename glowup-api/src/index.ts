@@ -2,8 +2,8 @@ import "dotenv/config";
 import express from "express";
 import cors from "cors";
 import rateLimit from "express-rate-limit";
-import { recommendRouter } from "./routes/recommend.js";
-import { feedbackRouter } from "./routes/feedback.js";
+import { recommendRouter } from "./routes/recommend";
+import { feedbackRouter } from "./routes/feedback";
 
 const PORT = parseInt(process.env.PORT ?? "3000", 10);
 const RATE_LIMIT_MAX = parseInt(process.env.RATE_LIMIT_MAX ?? "20", 10);
