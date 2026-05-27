@@ -1,0 +1,437 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000001 /* GlowUpApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100001 /* GlowUpApp.swift */; };
+		AA000002 /* MakeupRecommendation.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100002 /* MakeupRecommendation.swift */; };
+		AA000003 /* CorrectionFeedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100003 /* CorrectionFeedback.swift */; };
+		AA000004 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100004 /* APIClient.swift */; };
+		AA000005 /* RecommendViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100005 /* RecommendViewModel.swift */; };
+		AA000006 /* FeedbackViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100006 /* FeedbackViewModel.swift */; };
+		AA000007 /* ImagePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100007 /* ImagePickerView.swift */; };
+		AA000008 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100008 /* LoadingView.swift */; };
+		AA000009 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100009 /* HomeView.swift */; };
+		AA000010 /* FaceUploadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100010 /* FaceUploadView.swift */; };
+		AA000011 /* OutfitUploadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100011 /* OutfitUploadView.swift */; };
+		AA000012 /* RecommendationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100012 /* RecommendationView.swift */; };
+		AA000013 /* RecommendFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100013 /* RecommendFlowView.swift */; };
+		AA000014 /* SelfieUploadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100014 /* SelfieUploadView.swift */; };
+		AA000015 /* FeedbackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100015 /* FeedbackView.swift */; };
+		AA000016 /* FeedbackFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100016 /* FeedbackFlowView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA100001 /* GlowUpApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlowUpApp.swift; sourceTree = "<group>"; };
+		AA100002 /* MakeupRecommendation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MakeupRecommendation.swift; sourceTree = "<group>"; };
+		AA100003 /* CorrectionFeedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CorrectionFeedback.swift; sourceTree = "<group>"; };
+		AA100004 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		AA100005 /* RecommendViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendViewModel.swift; sourceTree = "<group>"; };
+		AA100006 /* FeedbackViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackViewModel.swift; sourceTree = "<group>"; };
+		AA100007 /* ImagePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePickerView.swift; sourceTree = "<group>"; };
+		AA100008 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		AA100009 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		AA100010 /* FaceUploadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceUploadView.swift; sourceTree = "<group>"; };
+		AA100011 /* OutfitUploadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutfitUploadView.swift; sourceTree = "<group>"; };
+		AA100012 /* RecommendationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationView.swift; sourceTree = "<group>"; };
+		AA100013 /* RecommendFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendFlowView.swift; sourceTree = "<group>"; };
+		AA100014 /* SelfieUploadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfieUploadView.swift; sourceTree = "<group>"; };
+		AA100015 /* FeedbackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackView.swift; sourceTree = "<group>"; };
+		AA100016 /* FeedbackFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackFlowView.swift; sourceTree = "<group>"; };
+		AA200001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA300001 /* GlowUp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GlowUp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA400001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA500001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA300001 /* GlowUp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA500002 /* GlowUp */ = {
+			isa = PBXGroup;
+			children = (
+				AA100001 /* GlowUpApp.swift */,
+				AA200001 /* Info.plist */,
+				AA500010 /* Models */,
+				AA500011 /* Networking */,
+				AA500012 /* ViewModels */,
+				AA500013 /* Views */,
+			);
+			path = GlowUp;
+			sourceTree = "<group>";
+		};
+		AA500010 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA100002 /* MakeupRecommendation.swift */,
+				AA100003 /* CorrectionFeedback.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA500011 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				AA100004 /* APIClient.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		AA500012 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				AA100005 /* RecommendViewModel.swift */,
+				AA100006 /* FeedbackViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		AA500013 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA100009 /* HomeView.swift */,
+				AA500014 /* Shared */,
+				AA500015 /* Recommend */,
+				AA500016 /* Feedback */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA500014 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				AA100007 /* ImagePickerView.swift */,
+				AA100008 /* LoadingView.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		AA500015 /* Recommend */ = {
+			isa = PBXGroup;
+			children = (
+				AA100010 /* FaceUploadView.swift */,
+				AA100011 /* OutfitUploadView.swift */,
+				AA100012 /* RecommendationView.swift */,
+				AA100013 /* RecommendFlowView.swift */,
+			);
+			path = Recommend;
+			sourceTree = "<group>";
+		};
+		AA500016 /* Feedback */ = {
+			isa = PBXGroup;
+			children = (
+				AA100014 /* SelfieUploadView.swift */,
+				AA100015 /* FeedbackView.swift */,
+				AA100016 /* FeedbackFlowView.swift */,
+			);
+			path = Feedback;
+			sourceTree = "<group>";
+		};
+		AA600001 = {
+			isa = PBXGroup;
+			children = (
+				AA500002 /* GlowUp */,
+				AA500001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA700001 /* GlowUp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA800002 /* Build configuration list for PBXNativeTarget "GlowUp" */;
+			buildPhases = (
+				AA400001 /* Frameworks */,
+				AA900001 /* Sources */,
+				AAA00001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GlowUp;
+			productName = GlowUp;
+			productReference = AA300001 /* GlowUp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AAB00001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					AA700001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = AA800001 /* Build configuration list for PBXProject "GlowUp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA600001;
+			productRefGroup = AA500001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA700001 /* GlowUp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AAA00001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA900001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000001 /* GlowUpApp.swift in Sources */,
+				AA000002 /* MakeupRecommendation.swift in Sources */,
+				AA000003 /* CorrectionFeedback.swift in Sources */,
+				AA000004 /* APIClient.swift in Sources */,
+				AA000005 /* RecommendViewModel.swift in Sources */,
+				AA000006 /* FeedbackViewModel.swift in Sources */,
+				AA000007 /* ImagePickerView.swift in Sources */,
+				AA000008 /* LoadingView.swift in Sources */,
+				AA000009 /* HomeView.swift in Sources */,
+				AA000010 /* FaceUploadView.swift in Sources */,
+				AA000011 /* OutfitUploadView.swift in Sources */,
+				AA000012 /* RecommendationView.swift in Sources */,
+				AA000013 /* RecommendFlowView.swift in Sources */,
+				AA000014 /* SelfieUploadView.swift in Sources */,
+				AA000015 /* FeedbackView.swift in Sources */,
+				AA000016 /* FeedbackFlowView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA800010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLES = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA800011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLES = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA800020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GlowUp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.glowup.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA800021 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GlowUp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.glowup.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA800001 /* Build configuration list for PBXProject "GlowUp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA800010 /* Debug */,
+				AA800011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA800002 /* Build configuration list for PBXNativeTarget "GlowUp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA800020 /* Debug */,
+				AA800021 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = AAB00001 /* Project object */;
+}

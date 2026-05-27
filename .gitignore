@@ -1,0 +1,14 @@
+# Backend
+glowup-api/node_modules/
+glowup-api/dist/
+glowup-api/.env
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.xcworkspace/xcuserdata/
+.build/
+
+# macOS
+.DS_Store
